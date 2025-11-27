@@ -1,0 +1,25 @@
+{
+  "name": "uwitech-blog",
+  "version": "1.0.0",
+  "description": "Headless blog powered by WordPress, built with Bun for speed and SEO",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun run src/dev.ts",
+    "build": "bun run src/build.ts",
+    "serve": "bun run src/serve.ts",
+    "generate": "bun run src/generate.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "marked": "^11.1.1"
+  },
+  "bunfig": {
+    "define": {
+      "process.env.NODE_ENV": "\"production\""
+    }
+  }
+}
